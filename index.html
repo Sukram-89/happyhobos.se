@@ -1,427 +1,350 @@
 <!doctype html>
-<html lang="en">
+<html lang="sv" class="no-js">
   <head>
     <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Happy Hobos - Home of consultants</title>
     <meta
-      content="Välkommen till Happy Hobos - Stockholms gladaste och kunniga IT-konsultbolag. Vi levererar expertis inom test, agile coachning och utveckling för att optimera din verksamhet. Kontakta oss idag för att ta nästa steg mot framgång inom IT."
       name="description"
+      content="Happy Hobos är ett IT-konsultbolag i Stockholm med testare och utvecklare. Vi hjälper team med testledning, testautomation och systemutveckling."
     />
-    <meta content="it-konsult, hobos, IT" name="keywords" />
-    <!-- Favicons -->
-    <link href="assets/img/favicon.png" rel="icon" />
-    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
-    <!-- Google Fonts -->
+    <meta name="keywords" content="it-konsult, test, testautomation, systemutveckling, Stockholm, hobos" />
+    <meta name="theme-color" content="#faf6ef" />
+    <link rel="alternate" hreflang="en" href="index_en.html" />
+    <link rel="icon" href="assets/img/favicon.png" />
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <!-- Vendor CSS Files -->
-    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
-    <link
-      href="assets/vendor/bootstrap/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
-      rel="stylesheet"
-    />
-    <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet" />
-    <link
-      href="assets/vendor/glightbox/css/glightbox.min.css"
-      rel="stylesheet"
-    />
-    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
-    <!-- Template Main CSS File -->
-    <link href="assets/css/style.css" rel="stylesheet" />
-    <!-- =======================================================
-  * Template Name: Maxim - v4.7.0
-  * Template URL: https://bootstrapmade.com/maxim-free-onepage-bootstrap-theme/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+    <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.css" />
+    <link rel="stylesheet" href="assets/css/site.css" />
   </head>
   <body>
-    <header id="header" class="fixed-top d-flex align-items-center">
-      <div class="container d-flex justify-content-between">
-        <div class="logo">
-          <h1>
-            <a href="index.html"
-              ><img
-                src="assets/img/happy-hobos-logo-high-contrast.jpg"
-                aria-hidden="true"
-            /></a>
-          </h1>
-        </div>
-        <nav id="navbar" class="navbar">
-          <ul>
-            <li>
-              <a class="nav-link scrollto active" href="#hero">Hem</a>
-            </li>
-            <li>
-              <a class="nav-link scrollto" href="#about">Om</a>
-            </li>
-            <li>
-              <a class="nav-link scrollto" href="#employment">Bli medlem</a>
-            </li>
-            <li>
-              <a class="nav-link scrollto" href="#team">Team</a>
-            </li>
-            <li>
-              <a class="nav-link scrollto" href="#contact">Kontakt</a>
-            </li>
-            <li>
-              <a class="nav-link scrollto" href="index_en.html">English</a>
-            </li>
-          </ul>
-          <i class="bi bi-list mobile-nav-toggle"></i>
+    <a class="skip-link" href="#main">Hoppa till innehållet</a>
+
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="index.html" aria-label="Happy Hobos, till startsidan">
+          <img src="assets/img/happy-hobos-logo-high-contrast.jpg" alt="Happy Hobos" width="168" height="40" />
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Meny">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="nav" id="nav" aria-label="Huvudmeny">
+          <a href="#tjanster">Tjänster</a>
+          <a href="#om">Om oss</a>
+          <a href="#team">Team</a>
+          <a href="#jobba">Jobba hos oss</a>
+          <a class="lang" href="index_en.html" hreflang="en" lang="en">EN</a>
+          <a class="nav-cta" href="#kontakt">Kontakta oss</a>
         </nav>
       </div>
     </header>
-    <section
-      id="hero"
-      class="d-flex flex-column justify-content-center align-items-center"
-    >
-      <div class="container text-center text-md-left">
-        <h1>Välkommen till <i>Happy Hobos</i></h1>
-        <h2>
-          Vi är ett gäng glada konsulter. Termen "hobo" förväxlas ofta med
-          hemlös eller tiggare, men sanningen är att de föredrog att vandra
-          genom livet.
-        </h2>
-        <a href="#about" class="btn-get-started scrollto">Om oss</a>
-      </div>
-    </section>
-    <main id="main">
-      <section id="about" class="about">
-        <div class="container">
-          <div class="row">
-            <div class="col-xl-6 col-lg-7">
-              <img src="assets/img/group-pic.jpg" class="img-fluid" alt="" />
-            </div>
-            <div class="col-xl-6 col-lg-5 pt-5 pt-lg-0">
-              <h3>Happy hobos</h3>
-              <p>
-                Varifrån härstammar namnet? Termen "Hobo" kan definieras som en
-                resande arbetare, vilket är ett perfekt ord för en IT-konsult i
-                dagens samhälle. Vi har två enkla mål på vårt företag, och det
-                är Transparens och Lycka, det är så enkelt.
-              </p>
-              <div class="icon-box">
-                <i class="bx bx-cube-alt"></i>
-                <h4>Transparens</h4>
-                <p>Vi strävar efter ett företag som är transparent.</p>
-              </div>
-              <div class="icon-box">
-                <i class="bx bx-cube-alt"></i>
-                <h4>Glädje</h4>
-                <p>
-                  Som ett företag strävar vi efter att sprida lycka bland våra
-                  medarbetare och våra kunder.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="employment" class="steps section-bg">
-        <div class="container">
-          <h3>Anledningar till att joina oss</h3>
-          <div class="row no-gutters">
-            <div class="col-lg-4 col-md-6 content-item">
-              <h4>Glada människor</h4>
-              <p>
-                Vårt främsta mål för företaget är att ha glada människor som
-                arbetar här. Vi tror att för att ha en framgångsrik och
-                motiverad organisation måste glädjen hos våra anställda vara en
-                prioritet. Och vi uppnår detta på olika sätt.
-              </p>
-            </div>
-            <div class="col-lg-4 col-md-6 content-item">
-              <h4>Transparens</h4>
-              <p>
-                Vi strävar efter att göra vårt företag så transparent som
-                möjligt för alla anställda. Förtroende och transparens har
-                hjälpt oss att växa, och detta sammanfaller även med vårt mål
-                att omge oss med glada kollegor. Att främja förtroende och
-                samarbete har hjälpt oss att utvecklas och förbli sanna mot oss
-                själva.
-              </p>
-            </div>
-            <div class="col-lg-4 col-md-6 content-item">
-              <h4>Bra lön</h4>
-              <p>
-                Hög fast månadslön med en trevlig bonus varje månad. Kontakta
-                oss för mer information; vi kommer att överträffa din nuvarande
-                lön ;)
-              </p>
-            </div>
-            <div class="col-lg-4 col-md-6 content-item">
-              <h4>Semester</h4>
-              <p>
-                Vi förstår att livet inte bara handlar om att automatisera
-                tester och skriva kod. Hemligheten med att vara vuxen är att
-                lägga till lite vila ovanpå det. Därför uppmuntrar vi våra
-                anställda att ta semester. Att ha en balans mellan arbete och
-                privatliv kommer bara hjälpa dig att blomstra både
-                professionellt och privat.
-              </p>
-            </div>
-            <div class="col-lg-4 col-md-6 content-item">
-              <h4>Friskvårdsbidrag</h4>
-              <p>
-                Jag menar... Vi har maximerat förmånerna för välbefinnande, vad
-                mer vill du veta? 🤔
-              </p>
-            </div>
-            <div class="col-lg-4 col-md-6 content-item">
-              <h4>Att vara en "Hobo"</h4>
-              <p>
-                Nu menar vi inte att du bör vara smutsig och ovårdad. Istället
-                omfamnar vi rollen som konsult som kommer att resa till olika
-                arbetsmiljöer och projekt. Det lämnar oss med en portfölj full
-                av kunskap och erfarenhet.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="team" class="team">
-        <div class="container">
-          <div class="section-title">
-            <h2>Team</h2>
-            <p>Möt några av våra kollegor.</p>
-          </div>
-          <div class="row">
-            <div class="col-xl-3 col-lg-4 col-md-6">
-              <div class="member">
-                <img src="assets/img/tommy.jpg" class="img-fluid" alt="profilbild på Tommy Månström" />
-                <div class="member-info">
-                  <div class="member-info-content">
-                    <h4>Tommy Månström</h4>
-                    <span>Senior Test Developer</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-xl-3 col-lg-4 col-md-6">
-              <div class="member">
-                <img src="assets/img/bwar.jpg" class="img-fluid" alt="profilbild på Bwar Maroof" />
-                <div class="member-info">
-                  <div class="member-info-content">
-                    <h4>Bwar Maroof</h4>
-                    <span>Testmanager</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-xl-3 col-lg-4 col-md-6">
-              <div class="member">
-                <img src="assets/img/jana.jpg" class="img-fluid" alt="profilbild på Jana Prihodko" />
-                <div class="member-info">
-                  <div class="member-info-content">
-                    <h4>Jana Prihodko</h4>
-                    <span>Test Lead</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-xl-3 col-lg-4 col-md-6">
-              <div class="member">
-                <img src="assets/img/markus.jpg" class="img-fluid" alt="profilbild på Markus Hoff" />
-                <div class="member-info">
-                  <div class="member-info-content">
-                    <h4>Markus Hoff</h4>
-                    <span>Senior Test Automation Engineer</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-xl-3 col-lg-4 col-md-6">
-              <div class="member">
-                <img src="assets/img/andreas.jpg" class="img-fluid" alt="profilbild på Andreas Karanikis" />
-                <div class="member-info">
-                  <div class="member-info-content">
-                    <h4>Andreas Karanikis</h4>
-                    <span>Test Lead</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-xl-3 col-lg-4 col-md-6">
-              <div class="member">
-                <img src="assets/img/carro.jpg" class="img-fluid" alt="profilbild på Caroline Blomquist" />
-                <div class="member-info">
-                  <div class="member-info-content">
-                    <h4>Caroline Blomquist</h4>
-                    <span>Senior Testledare</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-xl-3 col-lg-4 col-md-6">
-              <div class="member">
-                <img src="assets/img/erik.jpg" class="img-fluid" alt="profilbild på Erik Gunneriusson" />
-                <div class="member-info">
-                  <div class="member-info-content">
-                    <h4>Erik Gunneriusson</h4>
-                    <span>Test Automation Engineer</span>
-                  </div>
-                </div>
-              </div>
-            </div>
 
-            <div class="col-xl-3 col-lg-4 col-md-6">
-              <div class="member">
-                <img src="assets/img/helge.jpg" class="img-fluid" alt="profilbild på Helge Björk" />
-                <div class="member-info">
-                  <div class="member-info-content">
-                    <h4>Helge Björk</h4>
-                    <span>Test Engineer</span>
-                  </div>
+    <main id="main">
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <p class="eyebrow">IT-konsulter i Stockholm</p>
+            <h1>Kvalitet levererad av <em>glada</em> konsulter.</h1>
+            <p class="lead">
+              Happy Hobos är ett litet konsultbolag med testare och utvecklare.
+              Vi hjälper team att leverera mjukvara som håller, och vi har kul
+              på vägen.
+            </p>
+            <div class="actions">
+              <a class="btn btn-primary" href="#kontakt">Anlita oss <i class="bi bi-arrow-right"></i></a>
+              <a class="btn btn-ghost" href="#jobba">Bli en hobo</a>
+            </div>
+          </div>
+          <div class="hero-photo">
+            <img src="assets/img/group-pic.jpg" alt="Gänget på Happy Hobos runt ett bord en kväll ute" width="1000" height="750" />
+            <div class="sticker" aria-hidden="true"><div><strong>10</strong>glada<br />hobos</div></div>
+          </div>
+        </div>
+        <div class="wrap">
+          <dl class="facts">
+            <div><dt>10 konsulter</dt><dd>Testare och utvecklare</dd></div>
+            <div><dt>Test &amp; utveckling</dt><dd>Testledning, testautomation och kod</dd></div>
+            <div><dt>Stockholm</dt><dd>Parmmätargatan 24, Kungsholmen</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section services" id="tjanster">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <h2>Vad vi gör</h2>
+            <p>
+              De flesta av oss är testare, resten är utvecklare. Tillsammans
+              täcker vi hela vägen från teststrategi till färdig kod.
+            </p>
+          </div>
+          <div class="service-grid">
+            <article class="service reveal">
+              <div class="icon"><i class="bi bi-clipboard-check"></i></div>
+              <h3>Testledning</h3>
+              <p>
+                Vi tar ansvar för kvaliteten, från teststrategi och planering
+                till att leda testarbetet i team och leveranser.
+              </p>
+              <ul><li>Testledning</li><li>Teststrategi</li><li>Testmanagement</li></ul>
+            </article>
+            <article class="service reveal">
+              <div class="icon"><i class="bi bi-robot"></i></div>
+              <h3>Testautomation</h3>
+              <p>
+                Vi bygger automatiserade tester som teamet kan lita på och
+                orkar underhålla, så att varje release blir lite tråkigare
+                (på ett bra sätt).
+              </p>
+              <ul><li>Testautomation</li><li>Regressionstest</li><li>CI/CD</li></ul>
+            </article>
+            <article class="service reveal">
+              <div class="icon"><i class="bi bi-code-slash"></i></div>
+              <h3>Systemutveckling</h3>
+              <p>
+                Utvecklare som skriver kod med testbarhet i fokus och som gärna
+                tar ett tekniskt ledarskap i teamet.
+              </p>
+              <ul><li>Tech lead</li><li>Systemutveckling</li><li>Agilt</li></ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="om">
+        <div class="wrap">
+          <div class="reveal">
+            <p class="eyebrow">Om oss</p>
+            <h2>Varför heter vi Happy Hobos?</h2>
+            <div class="definition">
+              <div class="word">hobo <span>substantiv</span></div>
+              <p>En resande arbetare. Någon som föredrar att vandra genom livet.</p>
+            </div>
+          </div>
+          <div class="about-text reveal">
+            <p>
+              Termen "hobo" förväxlas ofta med hemlös eller tiggare, men
+              sanningen är att de valde att vandra. En hobo är en resande
+              arbetare, vilket är ett perfekt ord för en IT-konsult i dagens
+              samhälle.
+            </p>
+            <p>
+              Vi har två enkla mål på företaget: transparens och glädje. Så
+              enkelt är det.
+            </p>
+            <div class="values">
+              <div class="value">
+                <div class="num">01</div>
+                <div>
+                  <h3>Transparens</h3>
+                  <p>Vi strävar efter ett företag där alla vet hur saker och ting fungerar.</p>
                 </div>
               </div>
-            </div>
-            <div class="col-xl-3 col-lg-4 col-md-6">
-              <div class="member">
-                <img src="assets/img/frans.jpg" class="img-fluid" alt="profilbild på Frans Larsson" />
-                <div class="member-info">
-                  <div class="member-info-content">
-                    <h4>Frans Larsson</h4>
-                    <span>Test Automation Engineer</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-xl-3 col-lg-4 col-md-6">
-              <div class="member">
-                <img src="assets/img/robin.jpg" class="img-fluid" alt="profilbild på Robin Weidelid" />
-                <div class="member-info">
-                  <div class="member-info-content">
-                    <h4>Robin Weidelid</h4>
-                    <span>Tech Lead & Senior systemutvecklare</span>
-                  </div>
+              <div class="value">
+                <div class="num">02</div>
+                <div>
+                  <h3>Glädje</h3>
+                  <p>Vi vill sprida glädje bland både våra medarbetare och våra kunder.</p>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </section>
-      <section id="contact" class="contact">
-        <div class="container">
-          <div class="section-title">
-            <h2>Kontakt</h2>
-            <p>Kontakta oss gärna om du har några frågor om oss.</p>
+
+      <section class="section team" id="team">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <h2>Möt gänget</h2>
+            <p>Tio hobos med ryggsäcken full av erfarenhet från olika team, branscher och projekt.</p>
           </div>
-          <div class="row no-gutters justify-content-center">
-            <div class="col-lg-5 d-flex align-items-stretch">
-              <div class="info">
-                <div class="address">
-                  <i class="bi bi-geo-alt"></i>
-                  <h4>Adress:</h4>
-                  <p>Parmmätargatan 24, 112 24 Stockholm</p>
-                </div>
-                <div class="email mt-4">
-                  <i class="bi bi-envelope"></i>
-                  <h4>Mail:</h4>
-                  <p>hej@happyhobos.se</p>
-                </div>
-                <div class="phone mt-4">
-                  <i class="bi bi-phone"></i>
-                  <h4>Tele:</h4>
-                  <p>070 433 50 75</p>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-5 d-flex align-items-stretch">
-              <iframe
-                style="border: 0; width: 100%; height: 270px"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2035.1850733275996!2d18.047823399999995!3d59.3298639!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x465f9d62044beed7%3A0x9d4b62d1f5c3b725!2sParmm%C3%A4targatan%2024%2C%20112%2024%20Stockholm!5e0!3m2!1ssv!2sse!4v1673273104383!5m2!1ssv!2sse"
-                frameborder="0"
-                allowfullscreen
-              ></iframe>
-            </div>
+          <ul class="team-grid">
+            <li class="member">
+              <figure>
+                <div class="photo"><img src="assets/img/tommy.jpg" alt="Tommy Månström" loading="lazy" /></div>
+                <figcaption><h3>Tommy Månström</h3><span class="role">Senior Test Developer</span></figcaption>
+              </figure>
+            </li>
+            <li class="member">
+              <figure>
+                <div class="photo"><img src="assets/img/bwar.jpg" alt="Bwar Maroof" loading="lazy" /></div>
+                <figcaption><h3>Bwar Maroof</h3><span class="role">Testmanager</span></figcaption>
+              </figure>
+            </li>
+            <li class="member">
+              <figure>
+                <div class="photo"><img src="assets/img/jana.jpg" alt="Jana Prihodko" loading="lazy" /></div>
+                <figcaption><h3>Jana Prihodko</h3><span class="role">Test Lead</span></figcaption>
+              </figure>
+            </li>
+            <li class="member">
+              <figure>
+                <div class="photo"><img src="assets/img/markus.jpg" alt="Markus Hoff" loading="lazy" /></div>
+                <figcaption><h3>Markus Hoff</h3><span class="role">Senior Test Automation Engineer</span></figcaption>
+              </figure>
+            </li>
+            <li class="member">
+              <figure>
+                <div class="photo"><img src="assets/img/andreas.jpg" alt="Andreas Karanikis" loading="lazy" /></div>
+                <figcaption><h3>Andreas Karanikis</h3><span class="role">Test Lead</span></figcaption>
+              </figure>
+            </li>
+            <li class="member">
+              <figure>
+                <div class="photo"><img src="assets/img/carro.jpg" alt="Caroline Blomquist" loading="lazy" /></div>
+                <figcaption><h3>Caroline Blomquist</h3><span class="role">Senior Testledare</span></figcaption>
+              </figure>
+            </li>
+            <li class="member">
+              <figure>
+                <div class="photo"><img src="assets/img/erik.jpg" alt="Erik Gunneriusson" loading="lazy" /></div>
+                <figcaption><h3>Erik Gunneriusson</h3><span class="role">Test Automation Engineer</span></figcaption>
+              </figure>
+            </li>
+            <li class="member">
+              <figure>
+                <div class="photo"><img src="assets/img/helge.jpg" alt="Helge Björk" loading="lazy" /></div>
+                <figcaption><h3>Helge Björk</h3><span class="role">Test Engineer</span></figcaption>
+              </figure>
+            </li>
+            <li class="member">
+              <figure>
+                <div class="photo"><img src="assets/img/frans.jpg" alt="Frans Larsson" loading="lazy" /></div>
+                <figcaption><h3>Frans Larsson</h3><span class="role">Test Automation Engineer</span></figcaption>
+              </figure>
+            </li>
+            <li class="member">
+              <figure>
+                <div class="photo"><img src="assets/img/robin.jpg" alt="Robin Weidelid" loading="lazy" /></div>
+                <figcaption><h3>Robin Weidelid</h3><span class="role">Tech Lead &amp; Senior systemutvecklare</span></figcaption>
+              </figure>
+            </li>
+            <li class="team-join-item">
+              <a class="team-join" href="#jobba">
+                <span class="plus">+</span>
+                <div><strong>Du?</strong><span>Vi letar alltid efter fler glada hobos.</span></div>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section join" id="jobba">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <h2>Därför ska du bli en hobo</h2>
+            <p>Vårt främsta mål är att de som jobbar här är glada. Så här jobbar vi för det.</p>
+          </div>
+          <ol class="perks">
+            <li class="perk">
+              <h3>Glada människor</h3>
+              <p>
+                Vi tror att en framgångsrik och motiverad organisation kräver
+                att medarbetarnas glädje är en prioritet. Det uppnår vi på
+                flera olika sätt.
+              </p>
+            </li>
+            <li class="perk">
+              <h3>Transparens</h3>
+              <p>
+                Vi gör företaget så transparent som möjligt för alla anställda.
+                Förtroende och samarbete har hjälpt oss att växa och att förbli
+                sanna mot oss själva.
+              </p>
+            </li>
+            <li class="perk">
+              <h3>Bra lön</h3>
+              <p>
+                Hög fast månadslön med en trevlig bonus varje månad. Hör av dig
+                för mer information, vi kommer att slå din nuvarande lön ;)
+              </p>
+            </li>
+            <li class="perk">
+              <h3>Semester</h3>
+              <p>
+                Livet handlar inte bara om att automatisera tester och skriva
+                kod. Därför uppmuntrar vi alla att ta semester. Balans mellan
+                jobb och fritid gör dig bättre på båda.
+              </p>
+            </li>
+            <li class="perk">
+              <h3>Friskvårdsbidrag</h3>
+              <p>Vi har maxat friskvårdsbidraget. Vad mer vill du veta? 🤔</p>
+            </li>
+            <li class="perk">
+              <h3>Att vara en hobo</h3>
+              <p>
+                Nej, du behöver inte vara ovårdad. Vi omfamnar rollen som
+                konsult som reser mellan miljöer och projekt, och fyller
+                ryggsäcken med kunskap och erfarenhet.
+              </p>
+            </li>
+          </ol>
+          <div class="join-cta reveal">
+            <p>Låter det som du?</p>
+            <a class="btn btn-orange" href="mailto:hej@happyhobos.se?subject=Jag%20vill%20bli%20en%20hobo">Säg hej <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="kontakt">
+        <div class="wrap">
+          <div class="reveal">
+            <p class="eyebrow">Kontakt</p>
+            <h2>Behöver ditt team en hobo?</h2>
+            <p class="intro">
+              Berätta vad ni jobbar med så hör vi av oss. Frågor om att jobba
+              hos oss är lika välkomna.
+            </p>
+            <a class="mail-big" href="mailto:hej@happyhobos.se">hej@happyhobos.se</a>
+            <ul class="contact-list">
+              <li>
+                <i class="bi bi-telephone"></i>
+                <div><span class="label">Telefon</span><a href="tel:+46704335075">070 433 50 75</a></div>
+              </li>
+              <li>
+                <i class="bi bi-geo-alt"></i>
+                <div><span class="label">Adress</span>Parmmätargatan 24, 112 24 Stockholm</div>
+              </li>
+              <li>
+                <i class="bi bi-linkedin"></i>
+                <div><span class="label">LinkedIn</span><a href="https://www.linkedin.com/company/happy-hobos">Happy Hobos</a></div>
+              </li>
+            </ul>
+          </div>
+          <div class="map reveal">
+            <iframe
+              title="Karta till Parmmätargatan 24, Stockholm"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2035.1850733275996!2d18.047823399999995!3d59.3298639!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x465f9d62044beed7%3A0x9d4b62d1f5c3b725!2sParmm%C3%A4targatan%2024%2C%20112%2024%20Stockholm!5e0!3m2!1ssv!2sse!4v1673273104383!5m2!1ssv!2sse"
+              allowfullscreen
+            ></iframe>
           </div>
         </div>
       </section>
     </main>
-    <footer id="footer">
-      <div class="footer-top">
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-3 col-md-6">
-              <div class="footer-info">
-                <h3>Happy Hobos</h3>
-                <p>
-                  Parmmätargatan 24<br />112 24 Stockholm<br />
-                  <strong>Tele:</strong> +46 74 433 50 75<br />
-                  <strong>Mail:</strong> hej@happyhobos.se<br />
-                </p>
-                <div class="social-links mt-3">
-                  <!-- <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
-                <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a> -->
-                  <a
-                    href="https://www.linkedin.com/company/happy-hobos"
-                    class="linkedin"
-                    aria-label="Du hittar även oss på LinkedIn"
-                    ><i class="bx bxl-linkedin"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-2 col-md-6 footer-links">
-              <h4>Användbara länkar</h4>
-              <ul>
-                <li><i class="bx bx-chevron-right"></i> <a href="#">Hem</a></li>
-                <li>
-                  <i class="bx bx-chevron-right"></i> <a href="#about">Om</a>
-                </li>
-                <li>
-                  <i class="bx bx-chevron-right"></i>
-                  <a href="#employment">Bli medlem</a>
-                </li>
-                <li>
-                  <i class="bx bx-chevron-right"></i> <a href="#team">Team</a>
-                </li>
-                <li>
-                  <i class="bx bx-chevron-right"></i>
-                  <a href="#contact">Kontakt</a>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
 
-      <div class="container">
-        <div class="copyright">
-          &copy; Copyright <strong><span>Happy Hobos</span></strong
-          >. All Rights Reserved
-        </div>
-        <div class="credits">
-          <a
-            href="https://bootstrapmade.com/"
-            aria-label="Läs mer om vilken mall vi använt för denna webbplatsen"
-            >BootstrapMade</a
-          >
-        </div>
+    <footer class="site-footer">
+      <div class="wrap">
+        <img src="assets/img/happy-hobos-logo-high-contrast.jpg" alt="Happy Hobos" width="126" height="30" />
+        <nav aria-label="Sidfot">
+          <a href="#tjanster">Tjänster</a>
+          <a href="#om">Om oss</a>
+          <a href="#team">Team</a>
+          <a href="#jobba">Jobba hos oss</a>
+          <a href="#kontakt">Kontakt</a>
+        </nav>
+        <span>&copy; <span data-year>2026</span> Happy Hobos</span>
+        <a class="social" href="https://www.linkedin.com/company/happy-hobos" aria-label="Happy Hobos på LinkedIn"><i class="bi bi-linkedin"></i></a>
       </div>
     </footer>
-    <a
-      href="#"
-      class="back-to-top d-flex align-items-center justify-content-center"
-    >
-      <i class="bi bi-arrow-up-short"></i>
-    </a>
-    <!-- Vendor JS Files -->
-    <script src="assets/vendor/aos/aos.js"></script>
-    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
-    <!-- Template Main JS File -->
-    <script src="assets/js/main.js"></script>
+    <script src="assets/js/site.js"></script>
   </body>
 </html>
