@@ -1,0 +1,36 @@
+# Happy Hobos
+
+> Happy Hobos is an IT consultancy in Stockholm, Sweden, with ten consultants. Most are software testers (test leads, test managers and test automation engineers); the rest are software developers. The company's two stated values are transparency and happiness.
+
+Swedish name of the services: testledning, testautomation, systemutveckling.
+
+## Services
+
+- Test management: test strategy, test planning and leading the testing effort across teams and releases
+- Test automation: building and maintaining automated test suites, regression testing, CI/CD
+- Software development: development with a focus on testability, technical leadership (tech lead)
+
+## Team
+
+- Tommy Månström – Senior Test Developer
+- Bwar Maroof – Test Manager
+- Jana Prihodko – Test Lead
+- Markus Hoff – Senior Test Automation Engineer
+- Andreas Karanikis – Test Lead
+- Caroline Blomquist – Senior Test Lead
+- Erik Gunneriusson – Test Automation Engineer
+- Helge Björk – Test Engineer
+- Frans Larsson – Test Automation Engineer
+- Robin Weidelid – Tech Lead & Senior Developer
+
+## Contact
+
+- Email: hej@happyhobos.se
+- Phone: +46 70 433 50 75
+- Address: Parmmätargatan 24, 112 24 Stockholm, Sweden
+- LinkedIn: https://www.linkedin.com/company/happy-hobos
+
+## Pages
+
+- [Startsida (Swedish)](https://happyhobos.se/): services, about, team, reasons to join, contact
+- [Home (English)](https://happyhobos.se/index_en.html): the same content in English
